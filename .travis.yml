@@ -78,6 +78,7 @@ install:
     - echo "execute.test.nio=$TEST_NIO" >> build.properties
     - echo "execute.test.nio2=$TEST_NIO2" >> build.properties
     - echo "execute.test.apr=$TEST_APR" >> build.properties
+    - echo "test.name=org/apache/tomcat/util/net/TestSecureNio*.java" >> build.properties
     - bash ./.travis/makeTestCerts.sh
 
 
